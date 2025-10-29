@@ -1,0 +1,17 @@
+import { Header } from '@/components/layout/Header';
+import { Footer } from '@/components/layout/Footer';
+import { Hero } from '@/components/sections/Hero';
+import { Sobre } from '@/components/sections/Sobre';
+import { Instagram } from '@/components/sections/Instagram';
+
+export default function Home() {
+  return (
+    <>
+      <Header />
+      <Hero />
+      <Sobre />
+      <Instagram />
+      <Footer />
+    </>
+  );
+}

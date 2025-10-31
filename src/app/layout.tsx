@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Traças Control - Controle Profissional de Traças",
-  description: "Elimine traças de roupas e alimentos com soluções profissionais e seguras. Proteja seu lar com métodos modernos de controle de pragas.",
+  title: "Yummi Tranças - Arte e Beleza em Tranças",
+  description: "Especialistas em tranças artesanais e penteados exclusivos. Transforme seu visual com estilo e sofisticação.",
 };
 
 export default function RootLayout({

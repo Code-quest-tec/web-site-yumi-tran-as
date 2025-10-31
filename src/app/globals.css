@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0A0A0A;
+  --foreground: #E5E5E5;
+  --black: #000000;
+  --black-dark: #0A0A0A;
+  --gray-dark: #1A1A1A;
+  --gray-medium: #2A2A2A;
+  --gray-light: #4A4A4A;
+  --gray-lighter: #6B6B6B;
+  --gold: #D4AF37;
+  --gold-light: #F4D03F;
+  --gold-dark: #B8941A;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-black: var(--black);
+  --color-black-dark: var(--black-dark);
+  --color-gray-dark: var(--gray-dark);
+  --color-gray-medium: var(--gray-medium);
+  --color-gray-light: var(--gray-light);
+  --color-gray-lighter: var(--gray-lighter);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-gold-dark: var(--gold-dark);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
